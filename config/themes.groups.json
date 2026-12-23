@@ -396,5 +396,33 @@
   "sector": "반도체",
   "kind": "sub",
   "first_seen": null
+ },
+ {
+  "groupName": "프로브카드",
+  "keywords": [
+   "프로브카드"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "groupName": "MLCC",
+  "keywords": [
+   "MLCC"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "groupName": "PCB·CCL",
+  "keywords": [
+   "PCB",
+   "CCL"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": "2026-12-23"
  }
 ]
