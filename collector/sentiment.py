@@ -70,6 +70,7 @@ def build(config_path: str = "config/sentiment.yaml") -> dict:
         time_unit=time_unit,
     )
 
+    kw_by_name = {g["groupName"]: g["keywords"] for g in groups}
     greed_names = [g["groupName"] for g in cfg["greed"]]
     fear_names = [g["groupName"] for g in cfg["fear"]]
 
@@ -120,6 +121,7 @@ def build(config_path: str = "config/sentiment.yaml") -> dict:
         deviation = (recent_mean / base_mean - 1) * 100 if base_mean > 0 else 0.0
         return {
             "name": name,
+            "keywords": kw_by_name.get(name, []),
             "deviation": round(deviation, 1),
             "z": round(z_by_period[name].get(last_period, 0.0), 2),
             "series": [p for p in points if p["period"] > base_from],

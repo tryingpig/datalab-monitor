@@ -28,10 +28,10 @@ default_window: "4w"
 # 일간 데이터의 튐을 줄이는 이동평균(일). 주 단위 뷰를 살리려 7→3 으로 낮춤.
 smooth_days: 3
 
-# groups 는 폴백용 정적 목록입니다. 평소에는 sync_notion.py 가 Notion
-# 'Datalab-Monitor' DB 에서 받아 config/themes.groups.json 을 만들고 그걸 우선 씁니다.
-# (Notion 토큰이 없거나 동기화 실패 시에만 아래 목록으로 되돌아갑니다.)
-# Notion DB 와 동일하게 유지 — 그룹당 키워드 최대 20개.
+# groups 는 폴백용 정적 목록입니다. 평소에는 PC 의 company-log(tools/theme/search.py)가
+# config/themes.groups.json 을 올리고 그걸 우선 씁니다 (12-23 노션 연결 제거).
+# (그 파일이 없을 때만 아래 목록으로 되돌아갑니다.)
+# 그룹당 키워드 최대 20개.
 groups:
   - {groupName: HBM, sector: 반도체, keywords: [HBM, 고대역폭메모리, HBM4]}
   - {groupName: 유리기판·ABF, sector: 반도체, keywords: [유리기판, 글라스기판, ABF기판, TGV]}

@@ -52,7 +52,7 @@ def _window_stats(points: list[dict], days: int) -> dict:
 
 
 def _load_groups(cfg: dict, config_path: str) -> list[dict]:
-    """Notion 동기화본(themes.groups.json)이 있으면 그걸, 없으면 yaml 정적 groups.
+    """company-log 가 올린 목록(themes.groups.json)이 있으면 그걸, 없으면 yaml 정적 groups.
 
     sync_notion.py 가 만든 파일을 우선한다. 로컬에서 토큰 없이 돌리거나
     동기화가 실패하면 yaml 의 정적 목록으로 자연스럽게 되돌아간다.
@@ -62,7 +62,7 @@ def _load_groups(cfg: dict, config_path: str) -> list[dict]:
         with open(generated, encoding="utf-8") as fh:
             groups = json.load(fh)
         if groups:
-            print(f"  · 테마 목록: Notion 동기화본 {len(groups)}개 ({os.path.basename(generated)})")
+            print(f"  · 테마 목록: company-log 동기화본 {len(groups)}개 ({os.path.basename(generated)})")
             return groups
     print(f"  · 테마 목록: {os.path.basename(config_path)} 정적 {len(cfg['groups'])}개")
     return cfg["groups"]
@@ -104,6 +104,7 @@ def build(config_path: str = "config/themes.yaml") -> dict:
                 "name": name,
                 "keywords": group["keywords"],
                 "sector": group.get("sector") or "",
+                "kind": group.get("kind") or "sub",
                 "first_seen": group.get("first_seen"),
                 "current": points[-1]["ratio"],
                 "windows": {w["key"]: _window_stats(points, w["days"]) for w in windows},

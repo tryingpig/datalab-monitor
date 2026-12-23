@@ -3,87 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>데이터랩 관측소 — 검색량으로 보는 시장 관심도</title>
-<meta name="description" content="네이버 데이터랩 검색어 트렌드로 테마별 관심도와 투자심리 온도를 관측합니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex">
+<title>데이터랩 관측소 — Company Log 로 옮겼습니다</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f7f8;color:#1a1c1f;font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all}
+  main{max-width:520px;padding:32px 24px}
+  h1{font-size:1.4rem;margin:0 0 12px}
+  p{margin:0 0 10px;color:#3d4147}
+  a{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:8px;background:#1a1c1f;color:#fff;text-decoration:none;font-weight:700}
+  @media (prefers-color-scheme:dark){body{background:#131416;color:#eceef0}p{color:#b9bec5}a{background:#eceef0;color:#131416}}
+</style>
 </head>
 <body>
-
-<header class="masthead">
-  <div class="masthead__title">
-    <span class="masthead__mark" aria-hidden="true"></span>
-    <h1>데이터랩 관측소</h1>
-  </div>
-  <p class="masthead__sub">네이버 검색량으로 읽는 시장 관심도</p>
-  <p class="masthead__stamp" id="stamp">불러오는 중</p>
-</header>
-
-<div class="sample-note" id="sampleNote" hidden>
-  샘플 데이터입니다. <code>python -m collector</code> 를 한 번 돌리면 실제 값으로 바뀝니다.
-</div>
-
-<nav class="tabs" role="tablist" aria-label="관측 항목">
-  <button class="tab is-active" role="tab" id="tab-themes" aria-controls="panel-themes" aria-selected="true">테마 관심도</button>
-  <button class="tab" role="tab" id="tab-mood" aria-controls="panel-mood" aria-selected="false">공포 · 탐욕</button>
-</nav>
-
 <main>
-  <!-- ─────────── 테마 관심도 ─────────── -->
-  <section class="panel" id="panel-themes" role="tabpanel" aria-labelledby="tab-themes">
-    <div class="winbar" id="themeWindows" role="group" aria-label="관측 기간"></div>
-
-    <div class="readout" id="themeReadout"></div>
-
-    <p class="panel__hint">
-      막대는 <b>선택한 기간의 시작 대비 변화</b>, 오른쪽 숫자도 같은 기준입니다.
-      기간 버튼으로 1개월·3개월·6개월·1년을 바꿔 보고, 행을 누르면 그 기간 추이가 열립니다.
-    </p>
-
-    <ol class="rail" id="themeRail"></ol>
-
-    <p class="footnote">
-      데이터랩은 절대 검색량이 아니라 조회 구간 안의 상대 지수를 줍니다.
-      테마끼리 나란히 비교할 수 있도록 매 호출에 같은 앵커 키워드를 넣어 한 축으로 맞췄습니다.
-    </p>
-  </section>
-
-  <!-- ─────────── 공포 · 탐욕 ─────────── -->
-  <section class="panel" id="panel-mood" role="tabpanel" aria-labelledby="tab-mood" hidden>
-    <div class="gauge" id="gauge"></div>
-
-    <div class="mood-history">
-      <h2 class="section-title">지수 1년 추이</h2>
-      <div id="moodChart"></div>
-    </div>
-
-    <div class="signals">
-      <div class="signals__col signals__col--hot">
-        <h2 class="section-title">탐욕 신호</h2>
-        <ul id="greedList"></ul>
-      </div>
-      <div class="signals__col signals__col--cold">
-        <h2 class="section-title">공포 신호</h2>
-        <ul id="fearList"></ul>
-      </div>
-    </div>
-
-    <p class="footnote">
-      각 키워드군을 표준화한 뒤 탐욕 쪽과 공포 쪽의 차이로 만든 <b>실험적 보조지표</b>입니다.
-      옆에 붙는 백분율은 최근 7일 평균이 90일 평균에서 얼마나 벗어났는지를 뜻합니다.
-      검증된 지표가 아니니 단독 매매 근거로 쓰지 마세요.
-    </p>
-  </section>
+  <h1>데이터랩 관측소는 Company Log 로 옮겼습니다</h1>
+  <p>테마별 검색 관심도는 <b>시장 ▸ 테마</b>, 검색으로 본 공포·탐욕은 <b>시장 ▸ 검색 심리</b>에서 봅니다.</p>
+  <p>이 주소는 2026년 12월 23일부터 안내만 남깁니다.</p>
+  <a href="https://tryingpig.github.io/company-log/#theme">Company Log 열기</a>
 </main>
-
-<footer class="colophon">
-  <span>출처 · 네이버 데이터랩 검색어 트렌드</span>
-  <span>갱신 · 평일 18:30 KST</span>
-</footer>
-
-<script src="assets/app.js"></script>
 </body>
 </html>
