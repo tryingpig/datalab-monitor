@@ -1,0 +1,400 @@
+[
+ {
+  "groupName": "금융",
+  "keywords": [
+   "금융주",
+   "은행주",
+   "증권주"
+  ],
+  "sector": "금융",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "데이터센터",
+  "keywords": [
+   "데이터센터",
+   "AI데이터센터",
+   "데이터센터 관련주"
+  ],
+  "sector": "데이터센터",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "로봇",
+  "keywords": [
+   "로봇주",
+   "로봇 관련주",
+   "휴머노이드"
+  ],
+  "sector": "로봇",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "바이오",
+  "keywords": [
+   "바이오주",
+   "제약바이오",
+   "신약개발"
+  ],
+  "sector": "바이오",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "반도체",
+  "keywords": [
+   "반도체",
+   "반도체주",
+   "반도체 관련주"
+  ],
+  "sector": "반도체",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "방산",
+  "keywords": [
+   "방산주",
+   "방산 관련주",
+   "K방산"
+  ],
+  "sector": "방산",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "엔터테인먼트",
+  "keywords": [
+   "엔터주",
+   "엔터 관련주",
+   "K팝"
+  ],
+  "sector": "엔터테인먼트",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "원자력",
+  "keywords": [
+   "원전",
+   "원전주",
+   "원자력"
+  ],
+  "sector": "원자력",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "음식료",
+  "keywords": [
+   "음식료주",
+   "식품주",
+   "K푸드"
+  ],
+  "sector": "음식료",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "이차전지",
+  "keywords": [
+   "2차전지",
+   "이차전지",
+   "2차전지 관련주"
+  ],
+  "sector": "이차전지",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "전력기기",
+  "keywords": [
+   "전력기기",
+   "변압기",
+   "전선주"
+  ],
+  "sector": "전력기기",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "조선",
+  "keywords": [
+   "조선주",
+   "조선업",
+   "LNG선"
+  ],
+  "sector": "조선",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "친환경",
+  "keywords": [
+   "신재생에너지",
+   "태양광",
+   "풍력"
+  ],
+  "sector": "친환경",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "화장품",
+  "keywords": [
+   "화장품",
+   "K뷰티",
+   "인디뷰티"
+  ],
+  "sector": "화장품",
+  "kind": "theme",
+  "first_seen": null
+ },
+ {
+  "groupName": "풍력",
+  "keywords": [
+   "풍력",
+   "해상풍력",
+   "풍력발전"
+  ],
+  "sector": "친환경",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "태양광",
+  "keywords": [
+   "태양광",
+   "폴리실리콘",
+   "태양광발전"
+  ],
+  "sector": "친환경",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "K푸드·라면",
+  "keywords": [
+   "라면수출",
+   "K푸드",
+   "불닭"
+  ],
+  "sector": "음식료",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "비만치료제",
+  "keywords": [
+   "비만치료제",
+   "위고비",
+   "GLP-1"
+  ],
+  "sector": "바이오",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "건설·재건축",
+  "keywords": [
+   "건설주",
+   "재건축",
+   "정비사업"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "해운·운임",
+  "keywords": [
+   "해운",
+   "운임",
+   "HMM"
+  ],
+  "sector": "조선",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "함정·방산조선",
+  "keywords": [
+   "함정",
+   "잠수함",
+   "군함"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "항공우주",
+  "keywords": [
+   "항공우주",
+   "KAI",
+   "누리호"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "미사일·유도무기",
+  "keywords": [
+   "미사일",
+   "유도무기",
+   "천궁"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "지상·전차",
+  "keywords": [
+   "전차",
+   "K2전차",
+   "장갑차"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "로봇·피지컬AI",
+  "keywords": [
+   "휴머노이드",
+   "휴머노이드로봇",
+   "피지컬AI"
+  ],
+  "sector": "로봇",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "자율주행·FSD",
+  "keywords": [
+   "자율주행",
+   "FSD",
+   "로보택시",
+   "라이다"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "전기차",
+  "keywords": [
+   "전기차",
+   "캐즘",
+   "전기차수요"
+  ],
+  "sector": "이차전지",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "2차전지·ESS",
+  "keywords": [
+   "2차전지",
+   "전고체배터리",
+   "ESS"
+  ],
+  "sector": "이차전지",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "수소·연료전지",
+  "keywords": [
+   "수소",
+   "연료전지",
+   "수소차"
+  ],
+  "sector": "친환경",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "원전·SMR",
+  "keywords": [
+   "SMR",
+   "소형모듈원자로",
+   "원전주"
+  ],
+  "sector": "원자력",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "전력기기·전선",
+  "keywords": [
+   "변압기",
+   "전력기기",
+   "초고압케이블"
+  ],
+  "sector": "전력기기",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "AI 데이터센터",
+  "keywords": [
+   "AI데이터센터",
+   "데이터센터",
+   "액침냉각"
+  ],
+  "sector": "데이터센터",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "파운드리",
+  "keywords": [
+   "파운드리",
+   "2나노",
+   "TSMC"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "실리콘포토닉스·CPO",
+  "keywords": [
+   "실리콘포토닉스",
+   "CPO",
+   "광트랜시버"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "유리기판·ABF",
+  "keywords": [
+   "유리기판",
+   "글라스기판",
+   "ABF기판",
+   "TGV"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": null
+ },
+ {
+  "groupName": "HBM",
+  "keywords": [
+   "HBM",
+   "고대역폭메모리",
+   "HBM4"
+  ],
+  "sector": "반도체",
+  "kind": "sub",
+  "first_seen": null
+ }
+]
