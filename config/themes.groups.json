@@ -424,5 +424,34 @@
   "sector": "반도체",
   "kind": "sub",
   "first_seen": "2026-12-23"
+ },
+ {
+  "groupName": "통신장비",
+  "keywords": [
+   "통신장비",
+   "무선장비"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "groupName": "사이버보안",
+  "keywords": [
+   "사이버보안"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "groupName": "AI에이전트",
+  "keywords": [
+   "AI에이전트",
+   "AI비서"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-24"
  }
 ]
