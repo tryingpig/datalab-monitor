@@ -453,5 +453,84 @@
   "sector": "그 밖",
   "kind": "sub",
   "first_seen": "2026-12-24"
+ },
+ {
+  "groupName": "항공·LCC",
+  "keywords": [
+   "항공주",
+   "LCC"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "groupName": "양자암호통신",
+  "keywords": [
+   "양자암호통신",
+   "양자암호"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "groupName": "희토류",
+  "keywords": [
+   "희토류"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "groupName": "통신서비스",
+  "keywords": [
+   "통신주",
+   "주파수경매"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-26"
+ },
+ {
+  "groupName": "은행",
+  "keywords": [
+   "은행주",
+   "은행업종"
+  ],
+  "sector": "금융",
+  "kind": "sub",
+  "first_seen": "2026-12-26"
+ },
+ {
+  "groupName": "위성통신",
+  "keywords": [
+   "위성통신",
+   "저궤도위성"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-26"
+ },
+ {
+  "groupName": "대공방어",
+  "keywords": [
+   "요격체계",
+   "대드론"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": "2026-12-27"
+ },
+ {
+  "groupName": "자주포",
+  "keywords": [
+   "자주포",
+   "K9자주포"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": "2026-12-27"
  }
 ]
