@@ -532,5 +532,25 @@
   "sector": "방산",
   "kind": "sub",
   "first_seen": "2026-12-27"
+ },
+ {
+  "groupName": "SI·AX",
+  "keywords": [
+   "SI주",
+   "시스템통합"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "groupName": "우주발사체",
+  "keywords": [
+   "우주발사체",
+   "로켓발사"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-28"
  }
 ]
