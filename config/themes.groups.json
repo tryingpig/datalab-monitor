@@ -552,5 +552,15 @@
   "sector": "그 밖",
   "kind": "sub",
   "first_seen": "2026-12-28"
+ },
+ {
+  "groupName": "무인기",
+  "keywords": [
+   "무인기",
+   "군사드론"
+  ],
+  "sector": "방산",
+  "kind": "sub",
+  "first_seen": "2026-12-29"
  }
 ]
