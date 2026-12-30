@@ -562,5 +562,27 @@
   "sector": "방산",
   "kind": "sub",
   "first_seen": "2026-12-29"
+ },
+ {
+  "groupName": "구리",
+  "keywords": [
+   "구리",
+   "구리가격",
+   "구리관련주"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "groupName": "정유",
+  "keywords": [
+   "정유",
+   "정유주",
+   "정유업종"
+  ],
+  "sector": "그 밖",
+  "kind": "sub",
+  "first_seen": "2026-12-30"
  }
 ]
