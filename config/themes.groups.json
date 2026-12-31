@@ -584,5 +584,16 @@
   "sector": "그 밖",
   "kind": "sub",
   "first_seen": "2026-12-30"
+ },
+ {
+  "groupName": "FPSO·FLNG",
+  "keywords": [
+   "FPSO",
+   "FLNG",
+   "해양플랜트"
+  ],
+  "sector": "조선",
+  "kind": "sub",
+  "first_seen": "2026-12-31"
  }
 ]
